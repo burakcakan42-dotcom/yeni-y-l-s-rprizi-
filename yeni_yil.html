@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#03040a">
+<title>Beyza'ya — Yeni Yıl Sürprizi ♡</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#03040a;color:#f5f2ee;font-family:Georgia,serif;overflow-x:hidden}
+#scene{position:fixed;inset:0;z-index:0;pointer-events:none}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.hero{position:relative;z-index:2;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:7rem 1.2rem 12vh;background:linear-gradient(180deg,rgba(3,4,10,.35),rgba(3,4,10,.08) 50%,rgba(3,4,10,.88))}
+.topline{position:absolute;top:26px;left:0;right:0;color:#d9dceda8;font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.hero h1{font-size:clamp(2.3rem,7vw,5rem);font-weight:400;line-height:1.05;margin:0 0 1rem;text-shadow:0 2px 22px #000}
+.hero h1 em{color:#f4e9e7}
+.hero p{max-width:540px;color:#d6d6e0;font:15px/1.7 Arial,sans-serif;margin:0 auto 1.7rem}
+.btn{border:1px solid #d9d9e9a8;background:rgba(238,240,255,.1);color:#fff;border-radius:999px;padding:13px 24px;font:14px Arial,sans-serif;letter-spacing:.04em;cursor:pointer;backdrop-filter:blur(10px);transition:.25s}
+.btn:hover{background:rgba(238,240,255,.2);transform:translateY(-2px)}
+.scrollhint{margin-top:1.2rem;color:#c5c5d4a0;font:10px Arial,sans-serif;letter-spacing:.18em}
+.section{position:relative;z-index:2;min-height:90vh;padding:6rem 1.2rem 5rem;display:flex;flex-direction:column;align-items:center;text-align:center;background:linear-gradient(180deg,rgba(3,4,10,.88),#090b14 18%,#090b14)}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#b9c4e1;margin-bottom:1rem}
+.section h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:400;margin:0 0 .8rem}
+.lead{font:14px/1.7 Arial,sans-serif;color:#b9bdca;margin:0 0 2rem}
+.letter{width:min(100%,650px);text-align:left;padding:clamp(1.5rem,5vw,3rem);border:1px solid #cbd2e52c;border-radius:18px;background:linear-gradient(145deg,#ffffff0c,#ffffff04);box-shadow:0 20px 70px #0005;color:#e7e7ef;font-size:clamp(15px,2.5vw,17px);line-height:1.95;opacity:0;transform:translateY(18px);max-height:0;overflow:hidden;padding-top:0;padding-bottom:0;border-color:transparent;transition:opacity .7s,transform .7s,max-height .9s,padding .7s,border-color .7s}
+.letter.open{opacity:1;transform:none;max-height:1000px;padding:clamp(1.5rem,5vw,3rem);border-color:#cbd2e52c}
+.sign{text-align:right;margin-top:1.6rem;color:#fff;font-style:italic}
+.music{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:2rem}
+.music small{font:11px Arial,sans-serif;color:#aeb3c4}
+footer{position:relative;z-index:2;text-align:center;background:#090b14;color:#aeb3c4;padding:1.5rem 1rem 3rem;font:12px Arial,sans-serif;letter-spacing:.06em}
+.heart{color:#fff;font-size:18px}
+@media(max-width:600px){.hero{padding-bottom:13vh}.section{padding-top:4.5rem}.hero p{font-size:14px}}
+</style>
+</head>
+<body>
+<div id="scene"></div>
+<canvas id="snow"></canvas>
+<header class="hero">
+<div class="topline">Yeni bir yıl · 2027 &nbsp; | &nbsp; bitanem için ♡</div>
+<h1>Mutlu yıllar,<br><em>aşkıımmm.</em></h1>
+<p>Mesafeler olsa da kalbim hep yanında. Yeni yılın ilk sayfasına, sana söylemek istediklerimi bırakmak istedim.</p>
+<button class="btn" id="openLetter">Mektubunu aç ♡</button>
+<div class="scrollhint">AŞAĞI KAYDIR · SENİN İÇİN HAZIRLADIM</div>
+</header>
+<section class="section" id="mektup">
+<div class="eyebrow">Sana küçük bir not</div>
+<h2>kalbimden sana…</h2>
+<p class="lead">Bazen en güzel hediyeler, birkaç içten cümleden ibaret olur.</p>
+<article class="letter" id="letter">
+Aşkım,<br><br>
+Yeni bir yıla girdik. Takvim değişiyor, günler yeniden başlıyor ama benim en güzel dileğim değişmiyor: Senin mutlu olman ve hayatın boyunca yüzünün gülmesi.<br><br>
+Aramızda kilometreler olabilir. Her zaman yan yana olamayabiliriz. Ama bilmeni isterim ki uzaklık, sana verdiğim değeri azaltmıyor. Bazen bir mesajın, bazen sesini duymak, bütün günümü güzelleştirmeye yetiyor.<br><br>
+Bu yıl birlikte daha çok anı biriktirelim. Daha çok gülelim, birbirimizi daha iyi anlayalım ve zor günlerde de el ele vermeyi unutmayalım. Bir gün bu mesafelerin geride kaldığı, yeni yılı yan yana karşıladığımız günlere…<br><br>
+İyi ki hayatımdasın. Yeni yıl sana sağlık, huzur ve hayalini kurduğun güzellikleri getirsin. Ben de elimden geldiğince o güzelliklerin bir parçası olmak istiyorum.
+<div class="sign">Seni çok seven sevgilin ♡</div>
+</article>
+<div class="music">
+<button class="btn" id="musicBtn">♫ Love Song'u dinle</button>
+<small></small>
+<div id="youtubePlayer" style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none"></div>
+</div>
+</section>
+<footer>2027'de de, sonraki bütün yıllarda da… <span class="heart">♡</span></footer>
+<script type="module">
+
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+
+const host = document.querySelector('#scene');
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x03040a);
+scene.fog = new THREE.FogExp2(0x03040a, 0.035);
+
+const camera = new THREE.PerspectiveCamera(36, innerWidth/innerHeight, 0.1, 100);
+camera.position.set(0, 2.3, 11.5);
+camera.lookAt(0, 2.25, 0);
+
+const renderer = new THREE.WebGLRenderer({antialias:true, alpha:false});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.2;
+host.appendChild(renderer.domElement);
+
+scene.add(new THREE.AmbientLight(0xbec9e8, 1.35));
+const key = new THREE.DirectionalLight(0xffffff, 3.2);
+key.position.set(-4, 8, 6); scene.add(key);
+const rim = new THREE.PointLight(0xb8c9ff, 42, 18);
+rim.position.set(4, 5, -3); scene.add(rim);
+const warm = new THREE.PointLight(0xffffff, 18, 12);
+warm.position.set(-4, 2, 4); scene.add(warm);
+
+const bouquet = new THREE.Group();
+scene.add(bouquet);
+
+const petalMat = new THREE.MeshPhysicalMaterial({
+  color:0xf8f9ff, roughness:.32, metalness:.05,
+  clearcoat:.7, clearcoatRoughness:.22, side:THREE.DoubleSide
+});
+const innerMat = new THREE.MeshPhysicalMaterial({
+  color:0xffffff, roughness:.25, clearcoat:.9, side:THREE.DoubleSide
+});
+const leafMat = new THREE.MeshStandardMaterial({color:0x244c35, roughness:.8, side:THREE.DoubleSide});
+const stemMat = new THREE.MeshStandardMaterial({color:0x355b3e, roughness:.8});
+const paperMat = new THREE.MeshStandardMaterial({color:0x929bb0, metalness:.25, roughness:.42, side:THREE.DoubleSide});
+const ribbonMat = new THREE.MeshStandardMaterial({color:0xe8ebf5, metalness:.35, roughness:.3});
+
+function petalGeometry(length, width, curl=0) {
+  const shape = new THREE.BufferGeometry();
+  const verts=[], norms=[], indices=[];
+  const rows=12, cols=10;
+  for(let i=0;i<=rows;i++){
+    const t=i/rows;
+    for(let j=0;j<=cols;j++){
+      const u=(j/cols)*2-1;
+      const w=Math.sin(Math.PI*t)*width*(.25+.75*Math.pow(Math.abs(u),.65));
+      const x=u*w;
+      const y=length*t;
+      const z=0.12*Math.sin(Math.PI*t)+curl*t*t+0.12*u*u*Math.sin(Math.PI*t);
+      verts.push(x,y,z);
+    }
+  }
+  for(let i=0;i<rows;i++) for(let j=0;j<cols;j++){
+    const a=i*(cols+1)+j, b=a+cols+1;
+    indices.push(a,b,a+1,b,b+1,a+1);
+  }
+  shape.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));
+  shape.setIndex(indices); shape.computeVertexNormals();
+  return shape;
+}
+
+function makeRose(x,y,z,scale,phase) {
+  const g=new THREE.Group();
+  g.position.set(x,y,z); g.scale.setScalar(scale);
+  const layers=[
+    {n:9,r:.48,len:.92,w:.31,mat:petalMat,tilt:.48},
+    {n:8,r:.34,len:.72,w:.28,mat:petalMat,tilt:.26},
+    {n:7,r:.20,len:.50,w:.23,mat:innerMat,tilt:.08},
+    {n:5,r:.09,len:.31,w:.18,mat:innerMat,tilt:-.10}
+  ];
+  const petals=[];
+  for(let li=0;li<layers.length;li++){
+    const L=layers[li];
+    for(let i=0;i<L.n;i++){
+      const a=i/L.n*Math.PI*2+phase+li*.27;
+      const mesh=new THREE.Mesh(petalGeometry(L.len,L.w,.13),L.mat);
+      mesh.position.set(Math.cos(a)*L.r,Math.sin(a)*L.r*.65,.02*li);
+      mesh.rotation.z=a-Math.PI/2;
+      mesh.rotation.x=L.tilt;
+      mesh.castShadow=true;
+      g.add(mesh); petals.push({mesh,a,li,base:mesh.position.clone()});
+    }
+  }
+  const center=new THREE.Mesh(new THREE.SphereGeometry(.105,16,12),innerMat);
+  center.scale.set(1,.7,.7); center.position.z=.12; g.add(center);
+  g.userData={petals,phase};
+  bouquet.add(g);
+  return g;
+}
+
+// Twelve white roses in a rounded bouquet arrangement
+const roseSpecs=[
+ [0,4.75,.15,1.02],[-1.15,4.2,.25,.88],[1.12,4.22,.2,.9],
+ [-1.85,3.35,.05,.78],[-.62,3.55,.35,.88],[.65,3.55,.3,.9],[1.85,3.35,.05,.78],
+ [-1.25,2.75,.15,.72],[0,2.8,.45,.82],[1.25,2.75,.15,.72],
+ [-.55,2.05,.2,.68],[.58,2.05,.2,.68]
+];
+const roses=roseSpecs.map((s,i)=>makeRose(s[0],s[1],s[2],s[3],i*.51));
+
+// Stems
+for(const s of roseSpecs){
+  const curve=new THREE.CatmullRomCurve3([
+    new THREE.Vector3(s[0]*.25, .0, .0),
+    new THREE.Vector3(s[0]*.4, 1.0, .0),
+    new THREE.Vector3(s[0]*.65, 2.1, s[2]),
+    new THREE.Vector3(s[0], s[1]-0.45, s[2])
+  ]);
+  bouquet.add(new THREE.Mesh(new THREE.TubeGeometry(curve,24,.025,7,false),stemMat));
+}
+// leaves
+for(let i=0;i<13;i++){
+  const leaf=new THREE.Mesh(new THREE.SphereGeometry(1,14,10),leafMat);
+  const side=i%2?1:-1, y=.8+(i*.31)%2.2;
+  leaf.position.set(side*(.35+(i%4)*.23),y,.12);
+  leaf.scale.set(.48,.13,.07);
+  leaf.rotation.z=side*.42; bouquet.add(leaf);
+}
+
+// Silver wrapping cone
+const paper=new THREE.Mesh(new THREE.CylinderGeometry(.48,2.05,3.15,64,1,true,0,Math.PI*2),paperMat);
+paper.position.set(0,1.35,-.05); paper.rotation.z=Math.PI;
+bouquet.add(paper);
+const lowerFold=new THREE.Mesh(new THREE.ConeGeometry(.52,.85,48,1,true),paperMat);
+lowerFold.position.set(0,-.55,0); lowerFold.rotation.z=Math.PI; bouquet.add(lowerFold);
+
+// Ribbon band and bow
+const band=new THREE.Mesh(new THREE.TorusGeometry(.75,.085,12,64),ribbonMat);
+band.position.set(0,1.02,.52); band.rotation.x=Math.PI/2; bouquet.add(band);
+for(const sign of [-1,1]){
+ const bow=new THREE.Mesh(new THREE.TorusGeometry(.38,.075,12,40,Math.PI*1.65),ribbonMat);
+ bow.position.set(sign*.38,1.0,.68); bow.rotation.z=sign*.3; bouquet.add(bow);
+ const tail=new THREE.Mesh(new THREE.PlaneGeometry(.32,.95),ribbonMat);
+ tail.position.set(sign*.23,.52,.67); tail.rotation.z=sign*.22; bouquet.add(tail);
+}
+
+// Floating sparkling particles
+const particleCount=170, particlePositions=new Float32Array(particleCount*3), particleSpeeds=[];
+for(let i=0;i<particleCount;i++){
+ particlePositions[i*3]=(Math.random()-.5)*8;
+ particlePositions[i*3+1]=Math.random()*7;
+ particlePositions[i*3+2]=(Math.random()-.5)*4;
+ particleSpeeds.push(.25+Math.random()*.65);
+}
+const pGeo=new THREE.BufferGeometry();
+pGeo.setAttribute('position',new THREE.BufferAttribute(particlePositions,3));
+const pMat=new THREE.PointsMaterial({color:0xeaf0ff,size:.035,transparent:true,opacity:.8});
+const particles=new THREE.Points(pGeo,pMat); scene.add(particles);
+
+// Ground glow
+const floor=new THREE.Mesh(new THREE.CircleGeometry(3.2,64),new THREE.MeshBasicMaterial({color:0x101522,transparent:true,opacity:.45}));
+floor.rotation.x=-Math.PI/2; floor.position.y=-.15; scene.add(floor);
+
+let start=performance.now();
+function animate(now){
+ requestAnimationFrame(animate);
+ const t=(now-start)*.001;
+ bouquet.rotation.y=Math.sin(t*.42)*.045;
+ bouquet.position.y=Math.sin(t*1.15)*.055;
+ roses.forEach((r,i)=>{
+   const pulse=1+.018*Math.sin(t*1.5+i*.65);
+   r.scale.setScalar(roseSpecs[i][3]*pulse);
+   r.rotation.z=Math.sin(t*.65+i)*.018;
+   r.userData.petals.forEach(p=>{
+     p.mesh.rotation.x=(p.li===0?.48:p.li===1?.26:p.li===2?.08:-.1)+.035*Math.sin(t*1.2+i+p.a);
+   });
+ });
+ const pos=pGeo.attributes.position;
+ for(let i=0;i<particleCount;i++){
+   let y=pos.getY(i)+particleSpeeds[i]*.008;
+   if(y>7) y=-.2;
+   pos.setY(i,y);
+   pos.setX(i,pos.getX(i)+Math.sin(t+i)*.0008);
+ }
+ pos.needsUpdate=true;
+ renderer.render(scene,camera);
+}
+requestAnimationFrame(animate);
+
+addEventListener('resize',()=>{
+ camera.aspect=innerWidth/innerHeight; camera.updateProjectionMatrix();
+ renderer.setSize(innerWidth,innerHeight);
+});
+
+</script>
+<script>
+document.getElementById('openLetter').addEventListener('click',()=>{
+ const letter=document.getElementById('letter');
+ letter.classList.add('open');
+ document.getElementById('mektup').scrollIntoView({behavior:'smooth'});
+ document.getElementById('openLetter').textContent='Mektup açık ♡';
+});
+const musicBtn=document.getElementById('musicBtn');
+const youtubePlayer=document.getElementById('youtubePlayer');
+let youtubeOpen=false;
+musicBtn.addEventListener('click',()=>{
+ if(!youtubeOpen){
+  youtubePlayer.innerHTML='<iframe width="100%" height="100%" src="https://www.youtube.com/watch?v=naUqWQ-of6o&list=RDnaUqWQ-of6o&start_radio=1" title="Love Song" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>';
+  musicBtn.textContent='Ⅱ Müziği kapat';
+  youtubeOpen=true;
+ }else{
+  youtubePlayer.innerHTML='';
+  musicBtn.textContent="♫ Love Song'u dinle";
+  youtubeOpen=false;
+ }
+});
+const canvas=document.getElementById('snow'),ctx=canvas.getContext('2d');let flakes=[];
+function resizeSnow(){canvas.width=innerWidth;canvas.height=innerHeight;flakes=Array.from({length:85},()=>({x:Math.random()*canvas.width,y:Math.random()*canvas.height,r:Math.random()*2+.6,s:Math.random()*.65+.25,a:Math.random()*.5+.2}));}
+function drawSnow(){ctx.clearRect(0,0,canvas.width,canvas.height);for(const f of flakes){ctx.globalAlpha=f.a;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();f.y+=f.s;f.x+=Math.sin(f.y*.008)*.25;if(f.y>canvas.height+5){f.y=-5;f.x=Math.random()*canvas.width;}}requestAnimationFrame(drawSnow);}
+addEventListener('resize',resizeSnow);resizeSnow();drawSnow();
+</script>
+</body>
+</html>
